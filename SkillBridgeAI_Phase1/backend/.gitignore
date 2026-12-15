@@ -1,0 +1,6 @@
+.env
+skillbridge.db
+skillbridge.db-shm
+skillbridge.db-wal
+uploads/
+__pycache__/
